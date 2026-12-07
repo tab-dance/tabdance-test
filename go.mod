@@ -4,7 +4,7 @@ go 1.26.7
 
 require (
 	github.com/carapace-sh/carapace v1.18.1
-	github.com/charmbracelet/vhs v0.12.1
+	github.com/charmbracelet/vhs v0.12.2
 	github.com/creack/pty v1.1.24
 	github.com/mark3labs/mcp-go v1.5.0
 	github.com/pmezard/go-difflib v1.0.0
